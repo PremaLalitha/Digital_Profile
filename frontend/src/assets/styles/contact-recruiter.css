@@ -1,0 +1,218 @@
+/* Recruiter-friendly Contact section additions */
+
+/* Container */
+.contact-grid-recruiter {
+  align-items: stretch;
+}
+
+/* Left */
+.recruiter-left {
+  padding: 34px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info > h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.55rem;
+  margin-bottom: 22px;
+  color: var(--text-primary);
+}
+
+.contact-item {
+  gap: 16px;
+}
+
+.contact-card-hover {
+  border-radius: 14px;
+  padding: 14px 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.contact-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(124, 58, 237, 0.12);
+  border-color: rgba(124, 58, 237, 0.35);
+}
+
+.contact-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-link:hover {
+  color: var(--primary);
+}
+
+/* Social area inside left */
+.contact-social-section {
+  margin-top: 26px;
+}
+
+.contact-social-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.contact-social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-social-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card2);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-social-btn::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: radial-gradient(circle at 30% 30%, rgba(124,58,237,0.22), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.contact-social-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  background: var(--primary);
+  border-color: var(--primary);
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.18);
+  color: #fff;
+}
+
+.contact-social-btn:hover::after {
+  opacity: 1;
+}
+
+.contact-social-text {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* Right */
+.recruiter-right {
+  padding: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* Bottom */
+.contact-bottom {
+  margin-top: 26px;
+  text-align: center;
+}
+
+.contact-bottom-title {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.contact-bottom-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+
+.connect-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.65rem;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.connect-text {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 420px;
+}
+
+.connect-graphic {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.connect-svg {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  filter: drop-shadow(0 18px 28px rgba(0,0,0,0.06));
+}
+
+.contact-cta {
+  margin-top: 18px;
+}
+
+.btn-arrow {
+  display: inline-flex;
+  margin-left: 10px;
+  transition: transform 0.2s ease;
+}
+
+.contact-cta:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+/* Bottom */
+#contact .contact-bottom {
+  margin-top: 26px;
+  text-align: center;
+}
+
+#contact .contact-bottom-title {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.contact-bottom-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recruiter-right {
+    align-items: center;
+  }
+
+  .connect-text {
+    max-width: 100%;
+  }
+
+  .contact-card-hover {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+

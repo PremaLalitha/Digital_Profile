@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+/* ===== PREMIUM MIDNIGHT THEME (Dark) ===== */
+:root {
+  --primary: #a78bfa;
+  /* Violet 400 */
+  --primary-light: #c4b5fd;
+  /* Violet 300 */
+  --primary-dark: #8b5cf6;
+  /* Violet 500 */
+  --accent: #38bdf8;
+  /* Sky 400 */
+  --accent2: #2dd4bf;
+  /* Teal 400 */
+  --bg-dark: #030712;
+  /* Slate 950 */
+  --bg-card: #0f172a;
+  /* Slate 900 */
+  --bg-card2: #1e293b;
+  /* Slate 800 */
+  --surface: #0f172a;
+  --border: rgba(148, 163, 184, 0.12);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --gradient-main: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+  --gradient-card: linear-gradient(135deg, #0f172a 0%, #030712 100%);
+  --shadow-glow: 0 0 30px rgba(167, 139, 250, 0.1);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+/* ===== PROFESSIONAL AESTHETIC THEME (Light) ===== */
+[data-theme="light"] {
+  --primary: #4f46e5;
+  /* Indigo 600 */
+  --primary-light: #6366f1;
+  /* Indigo 500 */
+  --primary-dark: #4338ca;
+  /* Indigo 700 */
+  --accent: #0ea5e9;
+  /* Sky 600 */
+  --accent2: #0d9488;
+  /* Teal 600 */
+  --bg-dark: #f8fafc;
+  /* Slate 50 */
+  --bg-card: #ffffff;
+  --bg-card2: #f1f5f9;
+  /* Slate 100 */
+  --surface: #ffffff;
+  --border: rgba(148, 163, 184, 0.15);
+  --text-primary: #0f172a;
+  /* Slate 950 */
+  --text-secondary: #475569;
+  /* Slate 600 */
+  --text-muted: #64748b;
+  /* Slate 500 */
+  --shadow-card: 0 4px 15px rgba(0, 0, 0, 0.05);
+  --shadow-glow: 0 0 20px rgba(79, 70, 229, 0.05);
+  --gradient-card: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-dark);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.section-title h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+  letter-spacing: -0.02em;
+}
+
+/* Decoration line under title */
+.section-title h2::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: var(--primary);
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.section-title p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Selection */
+::selection {
+  background-color: var(--primary-light);
+  color: white;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out both;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-title h2 {
+    font-size: 2rem;
+  }
+}
